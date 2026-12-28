@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFF8F2">
+<meta name="description" content="대작 개인정보처리방침">
+<title>대작 개인정보처리방침</title>
+<link rel="icon" href="brand-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --cream:#FFF8F2; --cream-2:#FBF1E8; --card:#FFFFFF; --ink:#2B2320; --muted:#75675F; --faint:#9A8B82;
+  --line:#EBDDD2; --line-2:#E2D0C2; --coral:#E4452A; --coral-dark:#C5381F; --brown:#7F5040; --brown-deep:#5E3A2E;
+  --sans:"Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo",sans-serif;
+  --serif:"Noto Serif KR","Noto Serif CJK KR",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.7;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit} em{font-style:normal} ul,ol{list-style:none} img{max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,248,242,.86);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid rgba(226,208,194,.7)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:30px;width:auto;display:block}
+.brand span{font-size:.8rem;color:var(--muted);padding-left:12px;border-left:1px solid var(--line-2);letter-spacing:-.01em}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{font-size:.92rem;font-weight:500;color:#4d423c;text-decoration:none;transition:color .15s}
+.nav a:hover{color:var(--coral)}
+.nav .nav-cta{color:#fff;background:var(--ink);padding:9px 18px;border-radius:999px;font-weight:600}
+.nav .nav-cta:hover{background:var(--coral);color:#fff}
+
+/* hero */
+.hero{padding:88px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 10%,rgba(228,69,42,.07),transparent 70%),radial-gradient(50% 60% at 5% 90%,rgba(127,80,64,.06),transparent 70%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--coral)}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.28;letter-spacing:-.045em}
+.hero h1 em{color:var(--coral)}
+.hero .lead{margin-top:20px;font-size:clamp(1.02rem,1.5vw,1.2rem);color:var(--muted);letter-spacing:-.02em}
+.hero .lead em{color:var(--coral);font-weight:700}
+.hero-actions{display:flex;align-items:center;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 28px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;transition:background .15s,color .15s,border-color .15s,transform .15s}
+.btn-primary{background:var(--coral);color:#fff}
+.btn-primary:hover{background:var(--coral-dark)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn:focus-visible{outline:3px solid rgba(228,69,42,.35);outline-offset:3px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;font-size:.9rem;color:var(--muted)}
+.hero-points li{display:flex;align-items:center;gap:8px}
+.hero-points li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral);opacity:.8}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-card{width:100%;max-width:420px;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:#FFF8F2 url("brand-logo.png") center/100% auto no-repeat;box-shadow:0 30px 60px -30px rgba(94,58,46,.35),0 0 0 1px rgba(226,208,194,.8)}
+.hero-card-note{position:absolute;left:-18px;bottom:-18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px -22px rgba(94,58,46,.45);font-size:.86rem;line-height:1.5}
+.hero-card-note b{display:block;font-size:1.05rem;letter-spacing:-.03em}
+.hero-card-note span{color:var(--muted)}
+
+/* sections */
+.sec{padding:104px 0}
+.sec + .sec{border-top:1px solid var(--line)}
+.sec-grid{display:grid;grid-template-columns:320px 1fr;gap:64px;align-items:start}
+.sec-label{position:sticky;top:100px}
+.sec-label .no{display:block;font-size:.8rem;font-weight:700;letter-spacing:.2em;color:var(--coral);margin-bottom:14px}
+.sec-label h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,2.6vw,2.2rem);line-height:1.35;letter-spacing:-.04em}
+.sec-label p{margin-top:14px;color:var(--muted);font-size:.98rem}
+
+/* video types */
+.types{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.type{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 24px 22px;display:flex;gap:16px;align-items:flex-start;transition:border-color .2s,box-shadow .2s}
+.type:hover{border-color:var(--line-2);box-shadow:0 14px 30px -24px rgba(94,58,46,.5)}
+.type .ico{flex:none;width:44px;height:44px;border-radius:12px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.type h3{font-size:1.06rem;font-weight:700;letter-spacing:-.03em;line-height:1.4}
+.type p{margin-top:4px;font-size:.92rem;color:var(--muted);line-height:1.65}
+.type.wide{grid-column:1/-1}
+
+/* price */
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 26px 28px;display:flex;flex-direction:column;gap:22px}
+.price .len{font-size:.95rem;font-weight:600;color:var(--muted)}
+.price .len b{font-family:var(--serif);font-weight:600;font-size:1.5rem;color:var(--ink);margin-right:2px}
+.price .amount{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,3vw,2.6rem);letter-spacing:-.04em;line-height:1}
+.price .amount small{font-family:var(--sans);font-size:.95rem;font-weight:500;color:var(--muted);margin-left:4px}
+.price .dep{font-size:.84rem;color:var(--muted);border-top:1px dashed var(--line-2);padding-top:14px}
+.pay-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:14px}
+.pay{background:var(--cream-2);border:1px solid var(--line);border-radius:20px;padding:26px}
+.pay h4{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brown);margin-bottom:14px}
+.split{display:flex;height:8px;border-radius:999px;overflow:hidden;background:#fff;margin-bottom:12px}
+.split i:first-child{width:30%;background:var(--coral)}.split i:last-child{width:70%;background:#E9C9B8}
+.split-l{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;flex-wrap:wrap}
+.split-l b{font-weight:700}
+.pay p{font-size:.92rem;color:var(--muted);margin-top:14px;line-height:1.7}
+.pay strong{color:var(--ink);font-weight:700}
+
+/* steps */
+.steps{counter-reset:s;position:relative}
+.steps li{counter-increment:s;position:relative;display:grid;grid-template-columns:56px 1fr;gap:20px;padding:0 0 34px}
+.steps li::before{content:counter(s,decimal-leading-zero);width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--line-2);display:flex;align-items:center;justify-content:center;font-size:.95rem;font-weight:700;color:var(--coral);letter-spacing:.02em;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;left:28px;top:56px;bottom:0;width:1px;background:var(--line-2)}
+.steps li:last-child{padding-bottom:0}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:1.12rem;font-weight:700;letter-spacing:-.03em;padding-top:13px}
+.steps p{grid-column:2;margin-top:6px;font-size:.95rem;color:var(--muted);line-height:1.75}
+.steps p b{color:var(--ink);font-weight:700}
+.steps a{color:var(--coral);text-decoration:underline;text-underline-offset:3px}
+
+/* notes */
+.notes{background:var(--cream-2)}
+.note-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:start}
+.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 24px 22px}
+.note h3{font-size:1.02rem;font-weight:700;letter-spacing:-.03em;margin-bottom:8px;display:flex;gap:10px;align-items:baseline}
+.note h3::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--coral);transform:translateY(-2px)}
+.note p{font-size:.93rem;color:var(--muted);line-height:1.75}
+.note a{color:var(--coral)}
+
+/* reviews */
+.review-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.review-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.review-card blockquote{font-size:1rem;line-height:1.75}
+.review-meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.9rem}
+.review-meta .who{font-weight:700}
+.review-meta .kind{color:var(--muted)}
+
+/* cta */
+.cta{background:var(--brown-deep);color:#FBEFE6;padding:104px 0 110px}
+.cta-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.cta .kick{font-size:.78rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#F0B49F;margin-bottom:18px}
+.cta h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4vw,3.1rem);line-height:1.3;letter-spacing:-.045em}
+.cta h2 em{color:#F4A58E}
+.cta .mail-lead{margin-top:22px;font-size:1.05rem;line-height:1.8;color:#EBD9CE;max-width:560px}
+.cta-notes{margin-top:26px;display:grid;gap:6px;font-size:.92rem;color:#D9C2B5}
+.kakao-add{display:flex;flex-direction:column;align-items:center;gap:18px}
+.kakao-btn{background:#FEE500;color:#191919;width:100%;max-width:320px;height:58px;font-size:1.06rem;font-weight:700}
+.kakao-btn:hover{background:#F5DC00}
+.kakao-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.kakao-qr{background:#fff;border-radius:22px;padding:22px 22px 18px;width:100%;max-width:312px;text-align:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.kakao-qr img{display:block;width:100%;height:auto;padding:6px;background:#fff}
+.kakao-qr figcaption{margin-top:10px;font-size:.84rem;line-height:1.6;color:#6b5d55;letter-spacing:-.02em}
+.kakao-qr .qr-desktop{display:none}
+@media(min-width:760px),(hover:hover) and (pointer:fine){
+  .kakao-btn{display:none}
+  .kakao-qr .qr-desktop{display:block}
+  .kakao-qr .qr-mobile{display:none}
+}
+
+/* footer */
+footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
+.foot-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand .logo{font-family:var(--serif);font-weight:600;font-size:1.8rem;color:#F6E7DD;letter-spacing:-.04em}
+.foot-brand p{margin-top:4px;color:#C9B1A4}
+.foot-links{display:flex;gap:22px;flex-wrap:wrap}
+.foot-links a{color:#F6E7DD;text-decoration:none;font-weight:600}
+.foot-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.biz{padding-top:30px}
+.biz h2{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A695;margin-bottom:16px}
+.biz dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 40px}
+.biz dl>div{display:grid;grid-template-columns:118px 1fr;gap:12px}
+.biz dt{color:#B89C8E}
+.biz dd{color:#F1E2D8}
+.biz dd a{color:inherit;text-decoration:none}
+.biz .biz-note{margin-top:18px;font-size:.82rem;color:#B89C8E;line-height:1.7}
+.foot-bottom{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.78rem;color:#A98C7E}
+
+/* legal pages */
+.doc{padding:72px 0 96px}
+.doc .wrap{max-width:860px}
+.doc-head{padding-bottom:32px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.doc-head .eyebrow{margin-bottom:14px}
+.doc h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.04em}
+.doc-head p{margin-top:12px;color:var(--muted)}
+.doc h2{font-size:1.2rem;font-weight:700;letter-spacing:-.03em;margin:44px 0 12px}
+.doc h3{font-size:1.02rem;font-weight:700;margin:22px 0 8px}
+.doc p,.doc li{font-size:.98rem;color:#463b35;line-height:1.85}
+.doc p+p{margin-top:10px}
+.doc ol,.doc ul{padding-left:0;display:grid;gap:6px}
+.doc ol{counter-reset:d}
+.doc ol>li{counter-increment:d;position:relative;padding-left:30px}
+.doc ol>li::before{content:counter(d) ".";position:absolute;left:0;color:var(--coral);font-weight:600}
+.doc ul>li{position:relative;padding-left:18px}
+.doc ul>li::before{content:"";position:absolute;left:2px;top:.8em;width:5px;height:5px;border-radius:50%;background:var(--coral)}
+.doc table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.94rem;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.doc th,.doc td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;word-break:keep-all}
+.doc th{background:var(--cream-2);font-weight:700;white-space:nowrap}
+.doc .back{display:inline-flex;margin-top:56px;color:var(--coral);font-weight:600;text-decoration:none}
+
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:48px}
+  .hero-visual{justify-content:flex-start}
+  .hero-card{max-width:340px;aspect-ratio:1/1}
+  .sec-grid{grid-template-columns:1fr;gap:36px}
+  .sec-label{position:static}
+  .cta-grid{grid-template-columns:1fr;gap:44px}
+  .kakao-add{align-items:flex-start}
+}
+@media(max-width:759px){
+  .wrap{padding:0 20px}
+  .header-inner{height:60px}
+  .brand span{display:none}
+  .nav{gap:16px}
+  .nav a:not(.nav-cta){display:none}
+  .hero{padding:52px 0 56px}
+  .hero-card{max-width:260px}
+  .hero-card-note{left:auto;right:0;bottom:18px;padding:12px 14px}
+  .sec{padding:68px 0}
+  .types,.prices,.pay-grid,.note-grid,.review-list{grid-template-columns:1fr}
+  .price{flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding:22px}
+  .price .dep{width:100%;padding-top:10px}
+  .steps li{grid-template-columns:44px 1fr;gap:14px;padding-bottom:28px}
+  .steps li::before{width:44px;height:44px;font-size:.86rem}
+  .steps li::after{left:22px;top:44px}
+  .steps h3{padding-top:8px}
+  .cta{padding:72px 0 80px}
+  .kakao-add{align-items:center}
+  .biz dl{grid-template-columns:1fr}
+  .biz dl>div{grid-template-columns:104px 1fr}
+  footer{padding:48px 0 32px}
+  .doc{padding:48px 0 72px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header" id="top"><div class="wrap header-inner">
+  <a class="brand" href="index.html" aria-label="대작 홈"><img src="brand-wordmark.png" alt="대작"><span>대신 작업해 드림</span></a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="index.html#videos">만들 수 있는 영상</a>
+    <a href="index.html#price">가격</a>
+    <a href="index.html#process">진행 순서</a>
+    <a href="index.html#guide">안내</a>
+    <a class="nav-cta" href="index.html#apply">의뢰하기</a>
+  </nav>
+</div></header>
+<main class="doc"><div class="wrap">
+<header class="doc-head">
+  <p class="eyebrow">Privacy</p>
+  <h1>개인정보처리방침</h1>
+  <p>시행일: 2026년 12월 28일</p>
+</header>
+
+<p>대작(이하 "회사")은 영상 제작 서비스를 제공하면서 손님의 개인정보를 소중히 다루며, 아래와 같이 처리합니다.</p>
+
+<h2>1. 처리하는 개인정보</h2>
+<table>
+  <thead><tr><th>구분</th><th>항목</th></tr></thead>
+  <tbody>
+    <tr><td>의뢰·상담</td><td>이름, 구글 계정 이메일 주소(Gmail 또는 구글 계정에 연결된 다른 이메일), 카카오톡 프로필 이름, 소속·단체(알려 주신 경우), 카카오톡 대화 내용</td></tr>
+    <tr><td>제작 자료</td><td>구글 드라이브나 카카오톡으로 보내 주신 사진·영상·녹음·파일과 그 안에 담긴 얼굴, 목소리 등</td></tr>
+    <tr><td>입금 확인</td><td>입금자명, 입금 금액, 입금 시각</td></tr>
+    <tr><td>환불</td><td>환불받을 은행, 계좌번호, 예금주</td></tr>
+    <tr><td>현금영수증</td><td>휴대폰 번호(개인 소득공제용) 또는 교회 고유번호·사업자번호(지출증빙용)</td></tr>
+  </tbody>
+</table>
+
+<h2>2. 이용 목적</h2>
+<ul>
+  <li>상담과 견적 안내, 주문 접수와 진행 안내</li>
+  <li>구글 드라이브 폴더 공유, 자료 확인, 영상 제작과 수정, 결과물 전달</li>
+  <li>선금·잔금 입금 확인, 환불, 현금영수증 발급</li>
+  <li>문의와 불만 처리</li>
+</ul>
+
+<h2>3. 보관 기간</h2>
+<ul>
+  <li>보내 주신 자료와 시안, 미리보기, 원본: 납품일 또는 취소일로부터 15일이 지나면 삭제를 시작합니다. 구글 드라이브 휴지통으로 옮겨진 파일은 30일 안에 영구 삭제됩니다.</li>
+  <li>완성본 영상과 제작 참고기록: 원본을 보내 드릴 때 서비스 개선을 위한 내부 참고를 위해 보관해도 되는지 한 번 여쭙고, 동의해 주신 경우에만 1년 동안 보관합니다. 보관한 완성본과 참고기록은 외부에 공개하지 않습니다. 동의하지 않으셔도 서비스 이용에 불이익은 없습니다. 동의하지 않으시거나 답이 없으시면 완성본도 납품일 또는 취소일로부터 15일이 지나면 같은 방식으로 삭제를 시작합니다. 보관에 동의하신 뒤에도 삭제를 요청하시면 보관한 완성본과 제작 참고기록을 삭제합니다. 제작 참고기록에는 연락처, 이메일, 계좌를 넣지 않습니다.</li>
+  <li>카카오톡으로 받은 자료와 카카오톡으로 보내 드리려고 준비한 미리보기 파일: 해당 주문의 자료를 정리할 때 함께 삭제합니다. 주문으로 이어지지 않은 상담 자료는 그 대화방의 마지막 대화로부터 15일 뒤 삭제합니다.</li>
+  <li>카카오톡 상담 기록과 손님별 대화 맥락: 마지막 대화로부터 1년 동안 보관한 뒤 삭제합니다. 다만 계약 내용 안내, 환불 기준 안내, 작업 시작 동의, 수정 동의처럼 계약의 증빙이 되는 내용은 주문 기록으로 따로 남겨 아래 계약·결제 기록과 같이 5년 동안 보관합니다.</li>
+  <li>주문 관련 계약·결제 기록: 전자상거래 등에서의 소비자보호에 관한 법률에 따라 5년 동안 보관한 뒤 삭제합니다.</li>
+  <li>소비자의 불만 또는 분쟁 처리에 관한 기록: 전자상거래 등에서의 소비자보호에 관한 법률에 따라 3년 동안 보관한 뒤 삭제합니다.</li>
+  <li>환불 계좌와 현금영수증 정보: 환불과 현금영수증 발급이 끝나고 관계 법령에 따른 보관이 필요한 기간이 지나면 삭제합니다.</li>
+</ul>
+
+<h2>4. 제3자 제공, 처리 위탁과 국외 이전</h2>
+<ul>
+  <li>회사는 손님의 개인정보를 제3자에게 제공하지 않습니다. 다만 법령에 따라 요구되는 경우는 예외로 합니다.</li>
+  <li>자료와 결과물을 주고받기 위해 Google의 구글 드라이브, 소통을 위해 카카오의 카카오톡을 이용합니다.</li>
+  <li>회사는 상담과 영상 제작에 AI 서비스(Grok Bot)를 이용하고, AI 나레이션 제작에 Mureka를 이용합니다.</li>
+</ul>
+<p>서비스 제공을 위해 아래와 같이 개인정보 처리를 위탁하며, 이 과정에서 개인정보가 국외로 이전될 수 있습니다.</p>
+<table>
+  <thead><tr><th>이전받는 곳과 연락처</th><th>이전되는 국가</th><th>이전 항목</th><th>이전 시기와 방법</th><th>이용 목적과 보유 기간</th></tr></thead>
+  <tbody>
+    <tr><td>Grok Bot (운영: SpaceX Super Intelligence LLC, 문의: https://x.ai/privacy-portal/, privacy@x.ai)</td><td>미국 (AI 서비스의 작업용 컴퓨터는 미국에서 운영됩니다. 모델 제공사 등을 통해 다른 국가에서 처리될 수 있습니다)</td><td>상담 내용, 주문 정보, 제작에 필요한 자료와 요청 사항</td><td>상담과 영상 제작을 처리할 때 네트워크를 통해 전송</td><td>상담 응대와 영상 제작. AI 서비스의 작업용 컴퓨터에 있는 작업 파일은 납품일 또는 취소일로부터 15일 뒤 삭제하지만, 봇 대화 기록에 남은 내용은 해당 대화나 봇을 삭제할 때까지 보관됩니다.</td></tr>
+    <tr><td>Google Drive·Google Sheets (운영: Google LLC 및 계열사, 문의: Google 개인정보처리방침 https://policies.google.com/privacy)</td><td>미국 등 Google이 서버를 운영하는 국가</td><td>구글 계정 이메일 주소, 보내 주신 사진·영상·녹음·파일, 시안, 미리보기, 원본, 완성본, 구글 시트에 저장하는 주문 기록·입금 기록·상담 맥락</td><td>자료를 저장하거나 폴더를 공유할 때, 그리고 주문·입금 기록과 상담 맥락을 구글 시트에 기록할 때 네트워크를 통해 전송</td><td>자료 보관과 결과물 전달, 주문·입금 관리와 상담 기록. 대작은 보내 주신 자료와 시안, 미리보기, 원본을 납품일 또는 취소일로부터 15일이 지나면 삭제를 시작하며, 구글 드라이브 휴지통으로 옮겨진 파일은 30일 안에 영구 삭제됩니다. 보관에 동의해 주신 완성본 영상과 제작 참고기록은 1년 동안 보관합니다. 상담 맥락은 마지막 대화로부터 1년, 주문 관련 계약·결제 기록은 5년, 불만·분쟁 처리 기록은 3년 동안 보관한 뒤 삭제합니다. Google은 삭제된 파일을 자사 삭제 절차에 따라 처리합니다.</td></tr>
+    <tr><td>Mureka (운영: SKYWORK AI PTE. LTD., 싱가포르, 문의: help@mureka.ai)</td><td>미국 (서버) 및 운영사의 관계사가 있는 국가</td><td>AI 나레이션을 선택한 경우 나레이션 대본</td><td>AI 나레이션을 선택한 경우 나레이션을 만들 때 네트워크를 통해 전송</td><td>AI 나레이션 생성. 서비스 제공에 필요한 기간 동안 보유하며, 정해진 기간은 공개되어 있지 않습니다.</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>음악 생성 요청에는 손님의 개인정보를 넣지 않습니다. AI 나레이션을 선택하지 않으시면 나레이션 대본은 Mureka로 전달되지 않습니다.</li>
+  <li>국외 이전을 원하지 않으시면 카카오톡 프로필 "대작 | 영상 제작"으로 알려 주세요. 다만 위 서비스는 자료 보관, 상담, 영상·음악 제작에 쓰이므로, 이전을 거부하실 경우 영상 제작 서비스 제공이 어려울 수 있습니다.</li>
+</ul>
+
+<h2>5. 이용 후기</h2>
+<p>손님이 보내 주신 후기는 게시에 동의하신 경우 이름의 가운데 글자를 가려 홈페이지에 게시할 수 있습니다. 언제든 말씀하시면 바로 내려 드립니다.</p>
+
+<h2>6. 손님의 권리</h2>
+<p>손님은 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지를 요청하실 수 있습니다. 카카오톡 프로필 "대작 | 영상 제작"으로 요청해 주시면 확인 후 처리해 드립니다.</p>
+
+<h2>7. 안전성 확보 조치</h2>
+<p>손님별 구글 드라이브 폴더는 손님의 구글 계정 이메일에만 공유하고 공개 링크로 공유하지 않습니다. 개인정보는 업무에 필요한 범위에서만 다룹니다.</p>
+
+<h2>8. 개인정보 보호 문의</h2>
+<ul>
+  <li>상호: 대작 · 대표자: 김범수</li>
+  <li>주소: 전북특별자치도 익산시 부송로14길 22-14(부송동)</li>
+  <li>전화: 010-4558-7837 · 이메일: icic901018+video&#64;gmail.com</li>
+  <li>문의는 카카오톡 프로필 "대작 | 영상 제작"으로도 받고 있습니다.</li>
+</ul>
+
+<h2>9. 방침의 변경</h2>
+<p>이 방침이 바뀌면 바뀐 내용과 시행일을 홈페이지에 알려 드립니다.</p>
+<a class="back" href="index.html">← 대작 홈으로</a>
+</div></main>
+<footer><div class="wrap">
+  <div class="foot-top">
+    <div class="foot-brand"><div class="logo">대작</div><p>대작 · 인공지능이 대신 작업해 드림</p></div>
+    <nav class="foot-links" aria-label="약관과 문의">
+      <a href="terms.html">이용약관</a>
+      <a href="privacy.html"><strong>개인정보처리방침</strong></a>
+      <a href="index.html#apply">카카오톡 문의 (친구 추가 QR 코드)</a>
+    </nav>
+  </div>
+  <section class="biz" aria-labelledby="biz-title">
+    <h2 id="biz-title">사업자 정보</h2>
+    <dl>
+      <div><dt>상호</dt><dd>대작</dd></div>
+      <div><dt>대표자</dt><dd>김범수</dd></div>
+      <div><dt>사업장 주소</dt><dd>전북특별자치도 익산시 부송로14길 22-14(부송동)</dd></div>
+      <div><dt>전화번호</dt><dd><a href="tel:010-4558-7837">010-4558-7837</a></dd></div>
+      <div><dt>이메일</dt><dd><a href="mailto:icic901018+video@gmail.com">icic901018+video&#64;gmail.com</a></dd></div>
+      <div><dt>사업자등록번호</dt><dd>194-25-02271</dd></div>
+    </dl>
+    <p class="biz-note">의뢰와 문의는 카카오톡 프로필 "대작 | 영상 제작"으로 받고 있어요. 이메일로 보내 주신 문의도 카카오톡으로 안내해 드려요. 사업자 정보의 전화번호와 이메일은 전자상거래법에 따라 표시한 것이에요.</p>
+  </section>
+  <div class="foot-bottom"><span>© 대작</span></div>
+</div></footer>
+</body>
+</html>

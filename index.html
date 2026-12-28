@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFF8F2">
+<meta name="description" content="대작(大作)을 대신 작업해 드림. 그런데 인공지능이 대신 작업해서 가격이 싸요.">
+<title>대작 — 대신 작업해 드림</title>
+<link rel="canonical" href="https://daejak.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="대작">
+<meta property="og:title" content="대작 | AI 영상 제작 스튜디오">
+<meta property="og:description" content="대작(大作)을 대신 작업해 드림. 교회·가족·가게 영상을 3분 20,000원부터, 카카오톡으로 간편하게 의뢰하세요.">
+<meta property="og:url" content="https://daejak.com/">
+<meta property="og:image" content="https://daejak.com/hero-bg.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="brand-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --cream:#FFF8F2; --cream-2:#FBF1E8; --card:#FFFFFF; --ink:#2B2320; --muted:#75675F; --faint:#9A8B82;
+  --line:#EBDDD2; --line-2:#E2D0C2; --coral:#E4452A; --coral-dark:#C5381F; --brown:#7F5040; --brown-deep:#5E3A2E;
+  --sans:"Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo",sans-serif;
+  --serif:"Noto Serif KR","Noto Serif CJK KR",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.7;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit} em{font-style:normal} ul,ol{list-style:none} img{max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,248,242,.86);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid rgba(226,208,194,.7)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:30px;width:auto;display:block}
+.brand span{font-size:.8rem;white-space:nowrap;color:var(--muted);padding-left:12px;border-left:1px solid var(--line-2);letter-spacing:-.01em}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{font-size:.92rem;font-weight:500;color:#4d423c;text-decoration:none;transition:color .15s}
+.nav a:hover{color:var(--coral)}
+.nav .nav-cta{color:#fff;background:var(--ink);padding:9px 18px;border-radius:999px;font-weight:600}
+.nav .nav-cta:hover{background:var(--coral);color:#fff}
+
+/* hero */
+.hero{padding:120px 0 124px;position:relative;overflow:hidden;background:#0E0B0A url("hero-bg.png") right center/cover no-repeat;color:#FFF8F2}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,13,11,.72) 0%,rgba(16,13,11,.56) 30%,rgba(16,13,11,.30) 50%,rgba(16,13,11,.06) 72%,rgba(16,13,11,0) 100%),linear-gradient(180deg,rgba(16,13,11,.18) 0%,rgba(16,13,11,0) 35%,rgba(16,13,11,.28) 100%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,rgba(235,221,210,0),rgba(235,221,210,.28) 50%,rgba(235,221,210,0));pointer-events:none}
+.hero-grid{position:relative;display:block}
+.hero-copy{text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.45)}
+.hero .btn{text-shadow:none}
+.hero-copy{max-width:680px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--coral)}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.28;letter-spacing:-.045em}
+.hero h1{color:#FFF8F2}
+.hero h1 em{color:#FF6A4A}
+.nowrap{white-space:nowrap}
+.brand span{white-space:nowrap}
+.hero .lead{margin-top:22px;font-size:clamp(1.02rem,1.5vw,1.2rem);color:#E6D9CF;letter-spacing:-.02em}
+.hero .lead em{color:#FF8A6E;font-weight:700}
+.hero-actions{display:flex;align-items:center;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 28px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;transition:background .15s,color .15s,border-color .15s,transform .15s}
+.btn-primary{background:var(--coral);color:#fff}
+.btn-primary:hover{background:var(--coral-dark)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--ink);background:transparent}
+.hero .btn-ghost{border-color:rgba(255,248,242,.45);color:#FFF8F2;background:rgba(255,248,242,.06);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hero .btn-ghost:hover{border-color:#FFF8F2;background:rgba(255,248,242,.14)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn:focus-visible{outline:3px solid rgba(228,69,42,.35);outline-offset:3px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;font-size:.9rem;color:#D8C9BE}
+.hero-points li{display:flex;align-items:center;gap:8px}
+.hero-points li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral);opacity:.8}
+.hero-meta{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,248,242,.16);max-width:520px;color:#D8C9BE;font-size:.92rem}
+.hero-meta b{font-size:1.12rem;letter-spacing:-.03em;color:#FFF8F2}
+.hero-meta .dot{color:#FF6A4A}
+
+
+/* pain → solution : card-news carousel */
+.pain{padding:76px 0 84px;background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.pain-head{text-align:center;margin-bottom:34px}
+.pain-kicker{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.18em;color:var(--coral);margin-bottom:12px}
+.pain-kicker::before,.pain-kicker::after{content:"";width:24px;height:1px;background:var(--coral);opacity:.7}
+.pain-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1.35;letter-spacing:-.04em}
+.pain-stage{position:relative}
+.cn-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;padding:6px 0 18px;scrollbar-width:none;scroll-padding-left:0}
+.cn-track::-webkit-scrollbar{display:none}
+.cn-track:focus-visible{outline:3px solid rgba(228,69,42,.35);outline-offset:4px;border-radius:20px}
+.cn-card{position:relative;flex:0 0 340px;aspect-ratio:4/5;scroll-snap-align:start;border-radius:26px;background:#fff;border:1px solid var(--line);box-shadow:0 22px 44px -30px rgba(94,58,46,.5);padding:28px 28px 26px;display:flex;flex-direction:column;overflow:hidden}
+.cn-top{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--faint)}
+.cn-top .cn-no{color:var(--coral)}
+.cn-ico{width:84px;height:84px;border-radius:24px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;margin:auto 0 22px;color:var(--coral)}
+.cn-ico svg{width:44px;height:44px;display:block}
+.cn-card h3{font-family:var(--serif);font-weight:600;font-size:1.5rem;line-height:1.42;letter-spacing:-.04em;color:var(--ink)}
+.cn-card h3 em{color:var(--coral)}
+.cn-sub{margin-top:12px;font-size:.95rem;line-height:1.6;color:var(--muted)}
+.cn-card.solve{background:var(--ink);border-color:var(--ink);color:#FFF8F2;box-shadow:0 26px 50px -28px rgba(43,35,32,.7)}
+.cn-card.solve .cn-top{color:#B9A99E}
+.cn-card.solve .cn-top .cn-no{color:#FF7A5C}
+.cn-card.solve .cn-ico{background:rgba(255,122,92,.14);color:#FF7A5C;width:64px;height:64px;border-radius:20px;margin-bottom:18px}
+.cn-card.solve .cn-ico svg{width:34px;height:34px}
+.cn-card.solve h3{color:#FFF8F2;font-size:1.32rem;line-height:1.5}
+.cn-card.solve h3 strong{display:block;margin-top:8px;color:#FF7A5C;font-weight:600}
+.cn-card.solve h3 strong em{color:#fff}
+.cn-cta{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;background:var(--coral);color:#fff;font-weight:700;font-size:.95rem;text-decoration:none}
+.cn-cta:hover{background:var(--coral-dark)}
+.cn-nav{display:none;position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid var(--line-2);background:#fff;color:var(--ink);align-items:center;justify-content:center;cursor:pointer;box-shadow:0 12px 26px -14px rgba(43,35,32,.5);z-index:3;transition:opacity .15s,background .15s}
+.cn-nav:hover{background:var(--cream)}
+.cn-nav[disabled]{opacity:.35;cursor:default}
+.cn-nav svg{width:20px;height:20px}
+.cn-prev{left:-24px}
+.cn-next{right:-24px}
+.cn-ctrl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:14px}
+.cn-dots{display:flex;gap:8px}
+.cn-dots button{width:9px;height:9px;border-radius:999px;border:0;background:var(--line-2);padding:0;cursor:pointer;transition:width .2s,background .2s}
+.cn-dots button[aria-current="true"]{width:26px;background:var(--coral)}
+.cn-count{font-size:.86rem;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;min-width:44px}
+.cn-count b{color:var(--ink)}
+.cn-mbtn{display:flex;width:42px;height:42px;border-radius:50%;border:1px solid var(--line-2);background:#fff;color:var(--ink);align-items:center;justify-content:center;cursor:pointer}
+.cn-mbtn[disabled]{opacity:.35;cursor:default}
+.cn-mbtn svg{width:18px;height:18px}
+
+/* sections */
+.sec{padding:104px 0}
+.sec + .sec{border-top:1px solid var(--line)}
+.sec-grid{display:grid;grid-template-columns:320px 1fr;gap:64px;align-items:start}
+.sec-label{position:sticky;top:100px}
+.sec-label .no{display:block;font-size:.8rem;font-weight:700;letter-spacing:.2em;color:var(--coral);margin-bottom:14px}
+.sec-label h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,2.6vw,2.2rem);line-height:1.35;letter-spacing:-.04em}
+.sec-label p{margin-top:14px;color:var(--muted);font-size:.98rem}
+
+/* video types */
+.types{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.type{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 24px 22px;display:flex;gap:16px;align-items:flex-start;transition:border-color .2s,box-shadow .2s}
+.type:hover{border-color:var(--line-2);box-shadow:0 14px 30px -24px rgba(94,58,46,.5)}
+.type .ico{flex:none;width:44px;height:44px;border-radius:12px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.type h3{font-size:1.06rem;font-weight:700;letter-spacing:-.03em;line-height:1.4}
+.type p{margin-top:4px;font-size:.92rem;color:var(--muted);line-height:1.65}
+.type.wide{grid-column:1/-1}
+
+/* price */
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 26px 28px;display:flex;flex-direction:column;gap:22px}
+.price .len{font-size:.95rem;font-weight:600;color:var(--muted)}
+.price .len b{font-family:var(--serif);font-weight:600;font-size:1.5rem;color:var(--ink);margin-right:2px}
+.price .amount{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,3vw,2.6rem);letter-spacing:-.04em;line-height:1}
+.price .amount small{font-family:var(--sans);font-size:.95rem;font-weight:500;color:var(--muted);margin-left:4px}
+.price .dep{font-size:.84rem;color:var(--muted);border-top:1px dashed var(--line-2);padding-top:14px}
+.pay-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:14px}
+.pay{background:var(--cream-2);border:1px solid var(--line);border-radius:20px;padding:26px}
+.pay h4{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brown);margin-bottom:14px}
+.split{display:flex;height:8px;border-radius:999px;overflow:hidden;background:#fff;margin-bottom:12px}
+.split i:first-child{width:30%;background:var(--coral)}.split i:last-child{width:70%;background:#E9C9B8}
+.split-l{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;flex-wrap:wrap}
+.split-l b{font-weight:700}
+.pay p{font-size:.92rem;color:var(--muted);margin-top:14px;line-height:1.7}
+.pay strong{color:var(--ink);font-weight:700}
+
+/* steps */
+.steps{counter-reset:s;position:relative}
+.steps li{counter-increment:s;position:relative;display:grid;grid-template-columns:56px 1fr;gap:20px;padding:0 0 34px}
+.steps li::before{content:counter(s,decimal-leading-zero);width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--line-2);display:flex;align-items:center;justify-content:center;font-size:.95rem;font-weight:700;color:var(--coral);letter-spacing:.02em;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;left:28px;top:56px;bottom:0;width:1px;background:var(--line-2)}
+.steps li:last-child{padding-bottom:0}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:1.12rem;font-weight:700;letter-spacing:-.03em;padding-top:13px}
+.steps p{grid-column:2;margin-top:6px;font-size:.95rem;color:var(--muted);line-height:1.75}
+.steps p b{color:var(--ink);font-weight:700}
+.steps a{color:var(--coral);text-decoration:underline;text-underline-offset:3px}
+
+/* notes */
+.notes{background:var(--cream-2)}
+.note-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:start}
+.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 24px 22px}
+.note h3{font-size:1.02rem;font-weight:700;letter-spacing:-.03em;margin-bottom:8px;display:flex;gap:10px;align-items:baseline}
+.note h3::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--coral);transform:translateY(-2px)}
+.note p{font-size:.93rem;color:var(--muted);line-height:1.75}
+.note a{color:var(--coral)}
+
+/* reviews */
+.review-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.review-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.review-card blockquote{font-size:1rem;line-height:1.75}
+.review-meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.9rem}
+.review-meta .who{font-weight:700}
+.review-meta .kind{color:var(--muted)}
+
+/* cta */
+.cta{background:var(--brown-deep);color:#FBEFE6;padding:104px 0 110px}
+.cta-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.cta .kick{font-size:.78rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#F0B49F;margin-bottom:18px}
+.cta h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4vw,3.1rem);line-height:1.3;letter-spacing:-.045em}
+.cta h2 em{color:#F4A58E}
+.cta .mail-lead{margin-top:22px;font-size:1.05rem;line-height:1.8;color:#EBD9CE;max-width:560px}
+.cta-notes{margin-top:26px;display:grid;gap:6px;font-size:.92rem;color:#D9C2B5}
+.kakao-add{display:flex;flex-direction:column;align-items:center;gap:18px}
+.kakao-btn{background:#FEE500;color:#191919;width:100%;max-width:320px;height:58px;font-size:1.06rem;font-weight:700}
+.kakao-btn:hover{background:#F5DC00}
+.kakao-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.kakao-qr{background:#fff;border-radius:22px;padding:22px 22px 18px;width:100%;max-width:312px;text-align:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.kakao-qr img{display:block;width:100%;height:auto;padding:6px;background:#fff}
+.kakao-qr figcaption{margin-top:10px;font-size:.84rem;line-height:1.6;color:#6b5d55;letter-spacing:-.02em}
+.kakao-qr .qr-desktop{display:none}
+@media(min-width:760px),(hover:hover) and (pointer:fine){
+  .kakao-btn{display:none}
+  .kakao-qr .qr-desktop{display:block}
+  .kakao-qr .qr-mobile{display:none}
+}
+
+/* footer */
+footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
+.foot-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand .logo{font-family:var(--serif);font-weight:600;font-size:1.8rem;color:#F6E7DD;letter-spacing:-.04em}
+.foot-brand p{margin-top:4px;color:#C9B1A4}
+.foot-links{display:flex;gap:22px;flex-wrap:wrap}
+.foot-links a{color:#F6E7DD;text-decoration:none;font-weight:600}
+.foot-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.biz{padding-top:30px}
+.biz h2{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A695;margin-bottom:16px}
+.biz dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 40px}
+.biz dl>div{display:grid;grid-template-columns:118px 1fr;gap:12px}
+.biz dt{color:#B89C8E}
+.biz dd{color:#F1E2D8}
+.biz dd a{color:inherit;text-decoration:none}
+.biz .biz-note{margin-top:18px;font-size:.82rem;color:#B89C8E;line-height:1.7}
+.foot-bottom{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.78rem;color:#A98C7E}
+
+/* legal pages */
+.doc{padding:72px 0 96px}
+.doc .wrap{max-width:860px}
+.doc-head{padding-bottom:32px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.doc-head .eyebrow{margin-bottom:14px}
+.doc h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.04em}
+.doc-head p{margin-top:12px;color:var(--muted)}
+.doc h2{font-size:1.2rem;font-weight:700;letter-spacing:-.03em;margin:44px 0 12px}
+.doc h3{font-size:1.02rem;font-weight:700;margin:22px 0 8px}
+.doc p,.doc li{font-size:.98rem;color:#463b35;line-height:1.85}
+.doc p+p{margin-top:10px}
+.doc ol,.doc ul{padding-left:0;display:grid;gap:6px}
+.doc ol{counter-reset:d}
+.doc ol>li{counter-increment:d;position:relative;padding-left:30px}
+.doc ol>li::before{content:counter(d) ".";position:absolute;left:0;color:var(--coral);font-weight:600}
+.doc ul>li{position:relative;padding-left:18px}
+.doc ul>li::before{content:"";position:absolute;left:2px;top:.8em;width:5px;height:5px;border-radius:50%;background:var(--coral)}
+.doc table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.94rem;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.doc th,.doc td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;word-break:keep-all}
+.doc th{background:var(--cream-2);font-weight:700;white-space:nowrap}
+.doc .back{display:inline-flex;margin-top:56px;color:var(--coral);font-weight:600;text-decoration:none}
+
+@media(max-width:960px){
+  .cn-prev{left:-8px}
+  .cn-next{right:-8px}
+  .hero{background-position:72% center;padding:96px 0 100px}
+  .sec-grid{grid-template-columns:1fr;gap:36px}
+  .sec-label{position:static}
+  .cta-grid{grid-template-columns:1fr;gap:44px}
+  .kakao-add{align-items:flex-start}
+}
+@media(max-width:759px){
+  .wrap{padding:0 20px}
+  .header-inner{height:60px}
+  .brand span{display:none}
+  .nav{gap:16px}
+  .nav a:not(.nav-cta){display:none}
+  .hero{padding:60px 0 56px;background-position:100% 50%;background-size:auto 100%}
+  .hero::before{background:linear-gradient(180deg,rgba(16,13,11,.56) 0%,rgba(16,13,11,.50) 38%,rgba(16,13,11,.30) 62%,rgba(16,13,11,.22) 100%),linear-gradient(90deg,rgba(16,13,11,.30) 0%,rgba(16,13,11,.12) 55%,rgba(16,13,11,0) 100%)}
+  .hero-meta{margin-top:26px;padding-top:18px}
+  .pain{padding:54px 0 60px}
+  .pain-head{margin-bottom:24px}
+  .cn-track{gap:14px;margin:0 -20px;padding:6px 20px 16px;scroll-padding-left:20px}
+  .cn-card{flex-basis:min(78vw,320px);padding:24px 22px 22px;border-radius:22px}
+  .cn-ico{width:70px;height:70px;border-radius:20px;margin-bottom:18px}
+  .cn-ico svg{width:38px;height:38px}
+  .cn-card h3{font-size:1.36rem}
+  .cn-card.solve h3{font-size:1.2rem}
+  .cn-nav{display:none}
+  .cn-mbtn{display:flex;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-2);background:#fff;color:var(--ink);align-items:center;justify-content:center;cursor:pointer}
+  .cn-mbtn[disabled]{opacity:.35}
+  .cn-mbtn svg{width:18px;height:18px}
+  .sec{padding:68px 0}
+  .types,.prices,.pay-grid,.note-grid,.review-list{grid-template-columns:1fr}
+  .price{flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding:22px}
+  .price .dep{width:100%;padding-top:10px}
+  .steps li{grid-template-columns:44px 1fr;gap:14px;padding-bottom:28px}
+  .steps li::before{width:44px;height:44px;font-size:.86rem}
+  .steps li::after{left:22px;top:44px}
+  .steps h3{padding-top:8px}
+  .cta{padding:72px 0 80px}
+  .kakao-add{align-items:center}
+  .biz dl{grid-template-columns:1fr}
+  .biz dl>div{grid-template-columns:104px 1fr}
+  footer{padding:48px 0 32px}
+  .doc{padding:48px 0 72px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header" id="top"><div class="wrap header-inner">
+  <a class="brand" href="#top" aria-label="대작 홈"><img src="brand-wordmark.png" alt="대작"><span>영상 제작 · 대신 작업해 드림</span></a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="#videos">만들 수 있는 영상</a>
+    <a href="#price">가격</a>
+    <a href="#process">진행 순서</a>
+    <a href="#guide">안내</a>
+    <a class="nav-cta" href="#apply">의뢰하기</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero" aria-label="대작 소개"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <p class="eyebrow">AI 영상 제작 스튜디오 · AI VIDEO STUDIO</p>
+    <h1>대작(大作)을<br><span class="nowrap"><em>대</em>신 <em>작</em>업해 드림</span></h1>
+    <p class="lead">그런데 인공지능이 <em>대</em>신 <em>작</em>업해서 가격이 싸요.<br>교회와 가족, 가게의 장면을 한 편의 영상으로 만들어 드려요.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#apply">의뢰 방법 보기 <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="#price">가격 보기</a>
+    </div>
+    <ul class="hero-points"><li>AI 제작 공개</li><li>무료 수정 포함</li><li>선입금 30%만</li></ul>
+    <p class="hero-meta"><b>3분 20,000원부터</b><span class="dot" aria-hidden="true">·</span><span>선입금 30% · 잔금 70%</span></p>
+  </div>
+</div></section>
+
+<section class="pain" aria-labelledby="pain-title"><div class="wrap">
+  <div class="pain-head">
+    <p class="pain-kicker">이런 고민, 있으셨나요?</p>
+    <h2 id="pain-title">영상, 만들고는 싶은데…</h2>
+  </div>
+  <div class="pain-stage">
+    <button type="button" class="cn-nav cn-prev" aria-label="이전 카드" aria-controls="cn-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="cn-track" id="cn-track" tabindex="0" role="region" aria-roledescription="캐러셀" aria-label="고민과 해결 카드뉴스 4장">
+      <article class="cn-card" aria-roledescription="카드" aria-label="1 / 4">
+        <div class="cn-top"><span class="cn-no">01</span><span>/ 04</span></div>
+        <div class="cn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="14" height="14" rx="3"/><path d="M16.5 10l5-3v10l-5-3"/><path d="M8 9.2a1.8 1.8 0 1 1 2.6 1.6c-.7.4-1.1.8-1.1 1.6"/><circle cx="9.5" cy="15" r=".6" fill="currentColor"/></svg></div>
+        <h3>영상을 만들어야 하는데<br><em>할 줄 모른다...</em></h3>
+        <p class="cn-sub">편집 프로그램도 낯설고, 어디서부터 시작해야 할지 막막할 때가 있죠.</p>
+      </article>
+      <article class="cn-card" aria-roledescription="카드" aria-label="2 / 4">
+        <div class="cn-top"><span class="cn-no">02</span><span>/ 04</span></div>
+        <div class="cn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5V4.5A1.5 1.5 0 0 1 4.5 3h8l8.5 8.5a1.5 1.5 0 0 1 0 2.1l-7.4 7.4a1.5 1.5 0 0 1-2.1 0L3 12.5z"/><circle cx="7.5" cy="7.5" r="1.6"/><path d="M12 11.5h4M12 14.5h4M14 10v7"/></svg></div>
+        <h3>그래서 누군가에게<br>부탁해보려니 <em>비싸다...</em></h3>
+        <p class="cn-sub">맡기고는 싶지만 견적을 보면 선뜻 부탁하기가 망설여져요.</p>
+      </article>
+      <article class="cn-card" aria-roledescription="카드" aria-label="3 / 4">
+        <div class="cn-top"><span class="cn-no">03</span><span>/ 04</span></div>
+        <div class="cn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.6 1.8M9.5 2.5h5"/></svg></div>
+        <h3>할 줄 알더라도<br><em>한 세월이다...</em></h3>
+        <p class="cn-sub">직접 만들 수는 있어도, 자르고 붙이고 자막 넣다 보면 시간이 훌쩍 가요.</p>
+      </article>
+      <article class="cn-card solve" aria-roledescription="카드" aria-label="4 / 4">
+        <div class="cn-top"><span class="cn-no">04</span><span>/ 04</span></div>
+        <div class="cn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="14" height="14" rx="3"/><path d="M16.5 10l5-3v10l-5-3"/><path d="M8 9.3v5.4l4.4-2.7z" fill="currentColor"/></svg></div>
+        <h3>영상을 만들어야 하는데<br><span class="nowrap">기술도 시간도 돈도 없는</span><br>당신에게<br><strong><em>대작</em>이 대신 작업해드립니다.</strong></h3>
+        <a class="cn-cta" href="#apply">바로 문의하기 <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+    <button type="button" class="cn-nav cn-next" aria-label="다음 카드" aria-controls="cn-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="cn-ctrl">
+    <button type="button" class="cn-mbtn cn-prev" aria-label="이전 카드" aria-controls="cn-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="cn-dots" role="tablist" aria-label="카드 선택">
+      <button type="button" role="tab" aria-label="1번째 카드" aria-current="true"></button>
+      <button type="button" role="tab" aria-label="2번째 카드"></button>
+      <button type="button" role="tab" aria-label="3번째 카드"></button>
+      <button type="button" role="tab" aria-label="4번째 카드"></button>
+    </div>
+    <p class="cn-count" aria-live="polite"><b>1</b> / 4</p>
+    <button type="button" class="cn-mbtn cn-next" aria-label="다음 카드" aria-controls="cn-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</div></section>
+
+<section class="sec" id="videos" aria-labelledby="videos-title"><div class="wrap sec-grid">
+  <div class="sec-label"><span class="no">01 — VIDEO</span><h2 id="videos-title">만들 수 있는 영상</h2><p>교회와 가족, 가게의 장면을 한 편의 영상으로 만들어 드려요.</p></div>
+  <ul class="types">
+    <li class="type"><span class="ico" aria-hidden="true">🏕️</span><div><h3>수련회 후기 영상</h3><p>다녀온 수련회를 한 편의 영상으로 정리해요.</p></div></li>
+    <li class="type"><span class="ico" aria-hidden="true">📅</span><div><h3>연간 행사 보고 영상</h3><p>한 해의 행사를 모아 영상으로 담아요.</p></div></li>
+    <li class="type"><span class="ico" aria-hidden="true">📷</span><div><h3>가족 사진 영상</h3><p>쌓아 둔 가족 사진으로 영상을 만들어요.</p></div></li>
+    <li class="type"><span class="ico" aria-hidden="true">⛪</span><div><h3>교회 소개 영상</h3><p>우리 교회를 따뜻하게 소개하는 영상이에요.</p></div></li>
+    <li class="type"><span class="ico" aria-hidden="true">📚</span><div><h3>교회 교육부서 소개 영상</h3><p>교육부서의 이야기를 영상으로 소개해요.</p></div></li>
+    <li class="type"><span class="ico" aria-hidden="true">🏪</span><div><h3>가게 홍보 영상</h3><p>카페·식당·옷가게 등 가게를 소개하는 영상을 만들어요.</p></div></li>
+    <li class="type wide"><span class="ico" aria-hidden="true">🎙️</span><div><h3>강의 영상</h3><p>목소리만 녹음해서 보내 주시면, 자막과 화면을 입혀 강의 영상으로 만들어 드려요. 대본이나 슬라이드가 있으면 함께 보내 주셔도 돼요. 보내 주신 녹음이 신청하신 길이보다 길면, 맞는 길이로 바꾸고 차액은 잔금에 더해져요. 10분이 넘는 강의는 넘는 1분마다 5,000원이에요 (예: 20분 13만 원, 30분 18만 원). 60분이 넘는 강의는 카카오톡으로 문의해 주세요.</p></div></li>
+  </ul>
+</div></section>
+
+<section class="sec" id="price" aria-labelledby="price-title"><div class="wrap sec-grid">
+  <div class="sec-label"><span class="no">02 — PRICE</span><h2 id="price-title">길이만 고르면 끝,<br>가격은 이래요</h2><p>인공지능이 대신 작업해서 이 가격이 가능해요.</p></div>
+  <div>
+    <div class="prices">
+      <div class="price"><span class="len"><b>3</b>분 이내</span><span class="amount">20,000<small>원</small></span><span class="dep">선입금 6,000원 · 잔금 14,000원</span></div>
+      <div class="price"><span class="len"><b>5</b>분 이내</span><span class="amount">40,000<small>원</small></span><span class="dep">선입금 12,000원 · 잔금 28,000원</span></div>
+      <div class="price"><span class="len"><b>10</b>분 이내</span><span class="amount">80,000<small>원</small></span><span class="dep">선입금 24,000원 · 잔금 56,000원</span></div>
+    </div>
+    <div class="pay-grid">
+      <div class="pay"><h4>Payment</h4><div class="split" aria-hidden="true"><i></i><i></i></div><div class="split-l"><span><b>선입금 30%</b> · 접수 후</span><span><b>잔금 70%</b> · 고화질 납품 전</span></div><p>입금자명은 신청하신 이름과 같게 적어 주세요. 신청하신 분 성함과 입금자명이 다르면 꼭 카카오톡으로 알려 주세요. 알려 주시지 않으면 입금 확인이 늦어져, 작업 시작이나 원본 발송이 늦어질 수 있어요.</p></div>
+      <div class="pay"><h4>Note</h4><p><strong>AI로 제작해서 저렴해요.</strong><br>사람이 일일이 편집하는 대신 인공지능이 작업하고, 제작 방식은 처음부터 솔직하게 밝혀요.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="process" aria-labelledby="process-title"><div class="wrap sec-grid">
+  <div class="sec-label"><span class="no">03 — PROCESS</span><h2 id="process-title">신청부터 영상 받기까지,<br>8단계</h2><p>순서대로 따라오시면 돼요.</p></div>
+  <ol class="steps">
+    <li><div><h3>카카오톡으로 의뢰하기</h3><p>아래 <a href="#apply">카카오톡 친구 추가</a> 버튼이나 QR 코드로 카카오톡 프로필 "대작 | 영상 제작"을 친구로 추가하고 "작업 의뢰 원합니다"라고 보내 주세요. 같은 카톡 대화에서 가격과 진행 순서를 안내해 드려요. 의뢰하실 때는 <b>이름, 구글 계정 이메일 주소, 영상 종류, 신청 길이</b>를 알려 주세요.</p></div></li>
+    <li><div><h3>카카오톡으로 선금 안내 받고 선입금 30%</h3><p>알려 주신 정보가 모이면 카카오톡으로 주문번호, 선금(30%) 금액, 입금 계좌를 보내드려요. 입금자명은 신청하신 이름과 같게 적어 주세요. 신청하신 분 성함과 입금자명이 다르면 꼭 카카오톡으로 알려 주세요. 알려 주시지 않으면 입금 확인이 늦어져 작업 시작이 늦어질 수 있어요.</p></div></li>
+    <li><div><h3>자료 보내기 (구글 드라이브 또는 카카오톡)</h3><p>선금이 확인되면 알려 주신 구글 계정 이메일에만 공유한 '자료 올리는 폴더' 링크를 카카오톡으로 보내드려요. 드라이브로 올려 주시면 화질이 가장 좋지만, 카카오톡으로 보내 주셔도 괜찮아요. 카카오톡으로 보내실 때는 화질이 떨어지지 않게 원본 파일로 보내 주세요. 방법이 궁금하시면 말씀해 주세요. 압축(zip) 파일도 괜찮아요. 사진 업로드는 휴대폰보다 컴퓨터에서 하시면 더 편해요. 자료를 다 보내신 뒤, 다 보내셨다고 카카오톡으로 알려 주세요. 저희가 자료를 확인한 뒤 "영상 제작이 시작되면 자료를 더 보내실 수 없어요"라고 한 번 더 여쭤보고, 확인해 주시면 그때부터 작업이 시작된 것으로 봐요.</p></div></li>
+    <li><div><h3>스타일 시안 고르기</h3><p>스타일 시안은 이미지로 5개씩 보내드려요. 마음에 드는 게 없으면 세 번까지 다시 받을 수 있어서, 최대 20개(1~20번) 중에서 고르실 수 있어요. 고르신 뒤에는 더 말씀하실 내용이 있는지 여쭤보고, 작업을 시작해도 된다고 답해 주시면 기본 스토리보드를 보내드려요. 스토리보드를 확인하셔도 더 말씀하실 내용이 있는지 여쭤보고, 작업을 시작해도 된다고 답해 주시면 그때 영상 제작을 시작해요.</p></div></li>
+    <li><div><h3>스토리보드 확인</h3><p><b>무료 수정 5회</b> · 작업이 늘어지지 않게 정해 둔 횟수예요. 수정 요청을 받으면 더 수정하실 내용이 있는지 여쭤보고, 작업을 시작해도 된다고 답해 주시면 그때 수정해요. 수정 1회는 작업 시작에 동의하시기 전까지 모은 수정 요청 전체예요. 수정할 내용은 최대한 한 번에 모아서 보내 주세요. 수정 사항이 단 하나여도 1회로 세어요. 다섯 번을 모두 쓰시면 그 스토리보드로 제작하되, 제작을 시작하기 전에 더 말씀하실 내용이 있는지 여쭤보고 작업을 시작해도 된다고 답해 주시면 그때 시작해요.</p></div></li>
+    <li><div><h3>제작 후 480p 워터마크 미리보기</h3><p>미리보기는 드라이브 링크에 들어가지 않고 바로 보실 수 있게 카카오톡으로 영상 파일을 직접 보내드려요(파일이 너무 크면 구글 드라이브로 보내드려요). <b>무료 수정 3회</b> · 영상을 다시 만드는 데는 비용이 들어서, 4회째부터는 1회 5,000원이 잔금에 더해져요. 영상 수정은 모두 합쳐 최대 10회까지 할 수 있어요. 10회를 모두 쓰신 뒤 추가 수정을 원하시면 3회 묶음에 15,000원을 먼저 결제하는 추가 수정을 안내해 드려요. 추가 수정은 최대 2번(총 6회)까지 가능하며, 입금이 확인된 뒤 더 수정하실 내용이 있는지 여쭤보고 작업을 시작해도 된다고 답해 주시면 그때 시작해요. 추가 수정을 하지 않으시거나 모두 쓰시면 마지막으로 보내 드린 미리보기로 마무리하고 잔금 안내를 보내드려요. 수정 요청을 받으면 더 수정하실 내용이 있는지 여쭤보고, 작업을 시작해도 된다고 답해 주시면 그때 수정해요. 수정 1회는 작업 시작에 동의하시기 전까지 모은 수정 요청 전체예요. 수정할 내용은 최대한 한 번에 모아서 보내 주세요. 수정 사항이 단 하나여도 1회로 세어요.</p></div></li>
+    <li><div><h3>잔금 70% 입금</h3><p>잔금이 입금되지 않으면 3개월 동안 카카오톡으로 안내해 드리고, 그래도 입금이 없으면 주문이 취소되며 선입금(30%)은 환불되지 않아요. 입금자명은 신청하신 이름과 같게 적어 주세요. 신청하신 분 성함과 입금자명이 다르면 꼭 카카오톡으로 알려 주세요. 알려 주시지 않으면 입금 확인이 늦어져 원본 발송이 늦어질 수 있어요.</p></div></li>
+    <li><div><h3>고화질 원본 받기</h3><p>잔금이 확인되면 원본을 드릴 때 '시안·영상 받는 폴더'를 보기 전용으로 공유해 드리고, 그 폴더에 고화질 원본을 올린 뒤 카카오톡으로 알려 드려요.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="sec notes" id="guide" aria-labelledby="guide-title"><div class="wrap sec-grid">
+  <div class="sec-label"><span class="no">04 — NOTES</span><h2 id="guide-title">신청 전에<br>확인해 주세요</h2></div>
+  <div class="note-grid">
+    <article class="note"><h3>구글 계정 이메일이 필요해요</h3><p>자료를 올리는 폴더와 원본 영상을 받는 폴더를 구글 드라이브에 만들어, 알려 주신 구글 계정 이메일(Gmail 또는 구글 계정에 연결된 다른 이메일)에만 공유해 드려요. Gmail이 없으셔도 네이버 메일 같은 기존 이메일 주소로 구글 계정을 만들 수 있어요. 그렇게 만든 구글 계정에 연결된 이메일 주소도 괜찮아요.</p></article>
+    <article class="note"><h3>소통은 카카오톡으로 해요</h3><p>문의와 의뢰는 카카오톡 프로필 "대작 | 영상 제작"으로 보내 주세요. 친구 추가는 아래 <a href="#apply">카카오톡 친구 추가</a> 버튼이나 QR 코드로 하실 수 있어요. 안내도 카카오톡으로 드려요.</p></article>
+    <article class="note"><h3>취소와 환불</h3><p>자료를 다 보내셨다고 카카오톡으로 알려 주시고, 저희가 자료를 확인한 뒤 "이제 더 보내실 자료가 없다"고 확인해 주시면 그때부터 작업이 시작된 것으로 봐요. 그 전에 취소하시면 선금은 전액 돌려드리고, 그 뒤에 취소하시면 선금 30%는 돌려드리지 않아요. 다만 선금을 더 보내셔서 잔금에서 빼 드리기로 한 금액은 작업이 시작된 뒤 취소하셔도 돌려드려요. 취소는 카카오톡으로 알려 주세요. 환불받을 은행·계좌번호·예금주를 카카오톡으로 알려 주시면 그 계좌로 돌려드려요.</p></article>
+    <article class="note"><h3>사진이 없어도 만들 수 있어요</h3><p>사진이 없어도 AI 이미지 생성으로 영상을 만들 수 있어요. 사진 없이 맡기시면 저희가 카카오톡으로 영상의 목적, 보는 사람, 담고 싶은 장면과 내용, 분위기, 넣을 문구 등을 차례로 여쭤봐요. 로고처럼 넣고 싶은 파일이 있으면 올려 주세요. 저희가 영상 설명을 정리해 보내 드리고 "이대로 시작해 주세요"라고 확인해 주시면 그때부터 작업이 시작된 것으로 보고, 그 전에 취소하시면 선금은 전액 돌려드려요.</p></article>
+    <article class="note"><h3>자료는 한 번에 보내 주세요</h3><p>자료를 모두 보내신 뒤, 다 보내셨다고 카카오톡으로 알려 주세요. 저희가 자료를 확인한 다음 "영상 제작이 시작되면 자료를 더 보내실 수 없어요. 보내실 자료가 모두 도착했는지 확인해 주세요."라고 한 번 더 여쭤봐요. 확인해 주시면 빠진 요청 사항을 여쭙고, 더 말씀하실 내용이 있는지 확인한 뒤 작업을 시작해도 된다고 답해 주시면 스타일 시안 5가지를 보내드려요. 확인해 주신 뒤에는 자료를 더 보내실 수 없어요. 꼭 모든 자료를 다 보내신 다음 알려 주세요.</p></article>
+    <article class="note"><h3>목소리</h3><p>직접 녹음한 음성 파일을 보내 주시면 영상에 넣어 드려요.</p></article>
+    <article class="note"><h3>음악</h3><p>영상의 음악은 대작이 AI로 생성해 드려요. 대중가요나 다른 분의 음악은 저작권 위험이 있어서 영상에 넣지 않아요. 그런 음악을 쓰고 싶으시면 완성된 영상에 직접 넣어 사용해 주세요. AI로 생성한 음악이지만 퀄리티가 상당히 높아서 만족하실 거예요.</p></article>
+    <article class="note"><h3>좋은 화질로 보내 주세요</h3><p>사진과 영상은 원본 화질이 곧 완성 영상의 화질이에요. 드라이브로 올려 주시면 화질이 가장 좋지만, 카카오톡으로 보내 주셔도 괜찮아요. 카카오톡으로 보내실 때는 화질이 떨어지지 않게 원본 파일로 보내 주세요. 방법이 궁금하시면 말씀해 주세요. 사진 업로드는 휴대폰보다 컴퓨터에서 하시면 더 편해요. 강의 영상이라면, 녹음은 조용한 곳에서 또렷하게 해 주세요.</p></article>
+    <article class="note"><h3>시안을 고르면 스토리보드로 이어져요</h3><p>스타일 시안은 이미지로 5개씩 보내드려요. 마음에 드는 게 없으면 세 번까지 다시 받을 수 있어서, 최대 20개(1~20번) 중에서 고르실 수 있어요. 고르신 뒤에는 더 말씀하실 내용이 있는지 여쭤보고, 작업을 시작해도 된다고 답해 주시면 기본 스토리보드를 보내드려요. 스토리보드를 확인하셔도 더 말씀하실 내용이 있는지 여쭤보고, 작업을 시작해도 된다고 답해 주시면 그때 영상 제작을 시작해요. 스토리보드는 다섯 번까지 고칠 수 있어요. 작업이 늘어지지 않게 정해 둔 횟수예요. 다섯 번을 모두 쓰시면 그 스토리보드로 제작하되, 제작을 시작하기 전에 더 말씀하실 내용이 있는지 여쭤보고 작업을 시작해도 된다고 답해 주시면 그때 시작해요. 제작이 끝나면 480p 워터마크 미리보기를 드린 다음 잔금을 받고 원본을 보내드려요. 수정할 내용은 최대한 한 번에 모아서 보내 주세요. 수정 사항이 단 하나여도 1회로 세어요. 미리보기는 세 번까지 무료로 고칠 수 있어요. 영상을 다시 만드는 데는 비용이 들어서, 4회째부터는 1회 5,000원이 잔금에 더해져요. 영상 수정은 모두 합쳐 최대 10회까지 할 수 있어요. 10회를 모두 쓰신 뒤 추가 수정을 원하시면 3회 묶음에 15,000원을 먼저 결제하는 추가 수정을 안내해 드려요. 추가 수정은 최대 2번(총 6회)까지 가능하며, 입금이 확인된 뒤 더 수정하실 내용이 있는지 여쭤보고 작업을 시작해도 된다고 답해 주시면 그때 시작해요. 추가 수정을 하지 않으시거나 모두 쓰시면 마지막으로 보내 드린 미리보기로 마무리하고 잔금 안내를 보내드려요. 수정 요청을 받으면 더 수정하실 내용이 있는지 여쭤보고, 작업을 시작해도 된다고 답해 주시면 그때 수정해요. 수정 1회는 작업 시작에 동의하시기 전까지 모은 수정 요청 전체예요.</p></article>
+    <article class="note"><h3>잔금 안내</h3><p>잔금이 입금되지 않으면 3개월 동안 카카오톡으로 안내해 드리고, 그래도 입금이 없으면 주문이 취소되며 선입금(30%)은 환불되지 않아요.</p></article>
+    <article class="note"><h3>입금자명을 확인해 주세요</h3><p>입금자명은 신청하신 이름과 같게 적어 주세요. 신청하신 분 성함과 입금자명이 다르면 꼭 카카오톡으로 알려 주세요. 알려 주시지 않으면 입금 확인이 늦어져, 작업 시작이나 원본 발송이 늦어질 수 있어요.</p></article>
+    <article class="note"><h3>보내 주신 자료</h3><p>보내 주신 자료는 이 영상 제작에만 쓰고, 납품 또는 취소 후 15일이 지나면 삭제를 시작해요. 구글 드라이브 휴지통으로 옮겨진 파일은 30일 안에 영구 삭제돼요. 완성본 영상은 원본을 보내 드릴 때 서비스 개선을 위한 내부 참고용으로 보관해도 되는지 여쭤보고, 동의해 주신 경우에만 1년 동안 보관해요. 동의하지 않으셔도 불이익은 없어요.</p></article>
+    <article class="note"><h3>제작 기간</h3><p>보통 자료를 확인한 뒤 7일 안에 첫 미리보기를 보내 드리고, 원본은 잔금이 확인되면 바로 보내 드려요. 7일은 시안 선택, 스토리보드 확인, 작업 시작 동의처럼 답변을 기다리는 기간을 빼고 세어요. 수정이 많으면 더 걸릴 수 있어요. 사진 없이 AI 이미지로 만드는 경우에는 "이대로 시작해 주세요"라고 확인해 주신 때부터 세어요.</p></article>
+    <article class="note"><h3>저작권과 초상권</h3><p>보내 주신 사진·영상의 저작권과 초상권(미성년자 얼굴 포함 동의)은 의뢰하신 분이 책임져요.</p></article>
+  </div>
+</div></section>
+
+<section class="sec reviews" id="reviews" hidden aria-labelledby="reviews-title"><div class="wrap sec-grid">
+  <div class="sec-label"><span class="no">05 — REVIEWS</span><h2 id="reviews-title">이용 후기</h2><p>영상을 받아 보신 분의 이야기예요.</p></div>
+  <div class="review-list" id="review-list"></div>
+</div></section>
+
+<section class="cta" id="apply" aria-labelledby="cta-title"><div class="wrap cta-grid">
+  <div>
+    <p class="kick">Your story, our edit.</p>
+    <h2 id="cta-title"><em>대</em>신 <em>작</em>업,<br>맡겨 보세요</h2>
+    <p class="mail-lead">작업을 의뢰하고자 하시는 분은 카카오톡 프로필 "대작 | 영상 제작"을 친구로 추가하고 "작업 의뢰 원합니다"라고 보내 주시면 안내해 드리겠습니다.</p>
+    <div class="cta-notes">
+      <p>카카오톡 프로필 이름은 "대작 | 영상 제작"이에요.</p>
+      <p>구글 계정 이메일(Gmail 또는 구글 계정에 연결된 다른 이메일)이 필요해요.</p>
+    </div>
+  </div>
+  <div class="kakao-add">
+    <a class="btn kakao-btn" href="http://qr.kakao.com/talk/pBJvrmqXSzZO2WdP0uMugSBiNpA-">카카오톡으로 의뢰하기 <span aria-hidden="true">→</span></a>
+    <figure class="kakao-qr">
+      <img src="kakao-friend-qr.png" width="820" height="820" alt="카카오톡 친구 추가 QR 코드 (대작 | 영상 제작)">
+      <figcaption class="qr-desktop">휴대폰 카메라나 카카오톡 QR 스캔으로 이 QR 코드를 찍으면 친구 추가 화면이 열려요.</figcaption>
+      <figcaption class="qr-mobile">다른 휴대폰으로 찍거나 QR 코드를 저장해 스캔해도 친구를 추가할 수 있어요.</figcaption>
+    </figure>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="foot-top">
+    <div class="foot-brand"><div class="logo">대작</div><p>대작 · 인공지능이 대신 작업해 드림</p></div>
+    <nav class="foot-links" aria-label="약관과 문의">
+      <a href="terms.html">이용약관</a>
+      <a href="privacy.html"><strong>개인정보처리방침</strong></a>
+      <a href="#apply">카카오톡 문의 (친구 추가 QR 코드)</a>
+    </nav>
+  </div>
+  <section class="biz" aria-labelledby="biz-title">
+    <h2 id="biz-title">사업자 정보</h2>
+    <dl>
+      <div><dt>상호</dt><dd>대작</dd></div>
+      <div><dt>대표자</dt><dd>김범수</dd></div>
+      <div><dt>사업장 주소</dt><dd>전북특별자치도 익산시 부송로14길 22-14(부송동)</dd></div>
+      <div><dt>전화번호</dt><dd><a href="tel:010-4558-7837">010-4558-7837</a></dd></div>
+      <div><dt>이메일</dt><dd><a href="mailto:icic901018+video@gmail.com">icic901018+video&#64;gmail.com</a></dd></div>
+      <div><dt>사업자등록번호</dt><dd>194-25-02271</dd></div>
+      <div><dt>호스팅 제공</dt><dd>GitHub, Inc.</dd></div>
+    </dl>
+    <p class="biz-note">의뢰와 문의는 카카오톡 프로필 "대작 | 영상 제작"으로 받고 있어요. 이메일로 보내 주신 문의도 카카오톡으로 안내해 드려요. 사업자 정보의 전화번호와 이메일은 전자상거래법에 따라 표시한 것이에요.</p>
+  </section>
+  <div class="foot-bottom"><span>© 대작</span></div>
+</div></footer>
+
+<script src="reviews.js"></script>
+<script>
+(function(){
+  function maskName(name){
+    var s = String(name || '').replace(/\s+/g, '').trim();
+    if (!s) return '';
+    if (s.length === 1) return 'O';
+    if (s.length === 2) return s.charAt(0) + 'O';
+    var mid = '';
+    for (var i = 0; i < s.length - 2; i++) mid += 'O';
+    return s.charAt(0) + mid + s.charAt(s.length - 1);
+  }
+  function esc(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function showReviews(items){
+    if (!items || !items.length) return;
+    var list = document.getElementById('review-list');
+    var section = document.getElementById('reviews');
+    if (!list || !section) return;
+    var html = '';
+    for (var i = 0; i < items.length; i++){
+      var r = items[i] || {};
+      var name = maskName(r.name);
+      var type = String(r.type || '').trim();
+      var text = String(r.text || '').trim();
+      if (!name || !text) continue;
+      html += '<article class="review-card"><blockquote>' + esc(text) + '</blockquote>' +
+        '<p class="review-meta"><span class="who">' + esc(name) + '</span>' +
+        (type ? '<span class="kind">· ' + esc(type) + '</span>' : '') +
+        '</p></article>';
+    }
+    if (!html) return;
+    list.innerHTML = html;
+    section.hidden = false;
+  }
+  showReviews(Array.isArray(window.DAEJAK_REVIEWS) ? window.DAEJAK_REVIEWS : []);
+})();
+</script>
+<script>
+(function(){
+  var track = document.getElementById('cn-track');
+  if (!track) return;
+  var sec = track.closest('.pain');
+  var cards = Array.prototype.slice.call(track.querySelectorAll('.cn-card'));
+  var dots = Array.prototype.slice.call(sec.querySelectorAll('.cn-dots button'));
+  var prevs = Array.prototype.slice.call(sec.querySelectorAll('.cn-prev'));
+  var nexts = Array.prototype.slice.call(sec.querySelectorAll('.cn-next'));
+  var count = sec.querySelector('.cn-count b');
+  var idx = 0;
+  function padLeft(){ return parseFloat(getComputedStyle(track).scrollPaddingLeft) || 0; }
+  function target(i){
+    var x = cards[i].offsetLeft - cards[0].offsetLeft;
+    var max = track.scrollWidth - track.clientWidth;
+    return Math.max(0, Math.min(x, max));
+  }
+  function current(){
+    var max = track.scrollWidth - track.clientWidth;
+    if (track.scrollLeft >= max - 2) return cards.length - 1;
+    var best = 0, bd = Infinity, base = cards[0].offsetLeft - padLeft();
+    for (var i = 0; i < cards.length; i++){
+      var d = Math.abs((cards[i].offsetLeft - base) - track.scrollLeft);
+      if (d < bd){ bd = d; best = i; }
+    }
+    return best;
+  }
+  function sync(){
+    idx = current();
+    dots.forEach(function(d, i){ if (i === idx) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); });
+    count.textContent = String(idx + 1);
+    var atEnd = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+    prevs.forEach(function(b){ b.disabled = track.scrollLeft <= 2; });
+    nexts.forEach(function(b){ b.disabled = atEnd; });
+  }
+  function go(i){
+    i = Math.max(0, Math.min(cards.length - 1, i));
+    track.scrollTo({ left: target(i), behavior: 'smooth' });
+  }
+  prevs.forEach(function(b){ b.addEventListener('click', function(){ go(current() - 1); }); });
+  nexts.forEach(function(b){ b.addEventListener('click', function(){ go(current() + 1); }); });
+  dots.forEach(function(d, i){ d.addEventListener('click', function(){ go(i); }); });
+  track.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight'){ e.preventDefault(); go(current() + 1); }
+    if (e.key === 'ArrowLeft'){ e.preventDefault(); go(current() - 1); }
+  });
+  var t;
+  track.addEventListener('scroll', function(){ clearTimeout(t); t = setTimeout(sync, 60); sync(); }, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
+</body>
+</html>
