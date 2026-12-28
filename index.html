@@ -123,6 +123,17 @@ a{color:inherit} em{font-style:normal} ul,ol{list-style:none} img{max-width:100%
 .cn-mbtn[disabled]{opacity:.35;cursor:default}
 .cn-mbtn svg{width:18px;height:18px}
 
+
+/* second card-news : 대작에게 맡기면 좋은 점! */
+.merit{padding:76px 0 84px;background:var(--cream);border-bottom:1px solid var(--line);overflow:hidden}
+.merit .cn-badge{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:999px;background:var(--cream-2);color:var(--coral);font-size:.92rem;font-weight:800;letter-spacing:-.01em}
+.merit .cn-card.solve .cn-badge{background:rgba(255,122,92,.16);color:#FF7A5C}
+.merit .cn-top>span:last-child{font-size:.78rem;font-weight:700;letter-spacing:.16em}
+.merit .cn-card h3{font-size:1.42rem}
+.merit .cn-card.solve h3{font-size:1.3rem}
+.merit .cn-price{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--cream-2);font-size:.95rem;line-height:1.55;color:var(--brown-deep);font-weight:600}
+.merit .cn-price b{color:var(--coral);font-weight:800}
+
 /* sections */
 .sec{padding:104px 0}
 .sec + .sec{border-top:1px solid var(--line)}
@@ -276,6 +287,10 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
   .cn-ico svg{width:38px;height:38px}
   .cn-card h3{font-size:1.36rem}
   .cn-card.solve h3{font-size:1.2rem}
+  .merit{padding:54px 0 60px}
+  .merit .cn-card h3{font-size:1.3rem}
+  .merit .cn-card.solve h3{font-size:1.18rem}
+  .merit .cn-price{font-size:.9rem;padding:10px 12px}
   .cn-nav{display:none}
   .cn-mbtn{display:flex;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-2);background:#fff;color:var(--ink);align-items:center;justify-content:center;cursor:pointer}
   .cn-mbtn[disabled]{opacity:.35}
@@ -369,6 +384,52 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
     </div>
     <p class="cn-count" aria-live="polite"><b>1</b> / 4</p>
     <button type="button" class="cn-mbtn cn-next" aria-label="다음 카드" aria-controls="cn-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</div></section>
+
+<section class="merit" aria-labelledby="merit-title"><div class="wrap">
+  <div class="pain-head">
+    <p class="pain-kicker">대작의 장점 하나! 둘! 셋! 넷!</p>
+    <h2 id="merit-title">대작에게 맡기면 좋은 점!</h2>
+  </div>
+  <div class="pain-stage">
+    <button type="button" class="cn-nav cn-prev" aria-label="이전 카드" aria-controls="merit-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="cn-track" id="merit-track" tabindex="0" role="region" aria-roledescription="캐러셀" aria-label="대작에게 맡기면 좋은 점 카드뉴스 4장">
+      <article class="cn-card" aria-roledescription="카드" aria-label="1 / 4">
+        <div class="cn-top"><span class="cn-badge">대작의 장점 하나!</span><span>/ 04</span></div>
+        <div class="cn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.8 3.6-6 7-6s6.2 2.2 7 6"/><path d="M18.5 3.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z" fill="currentColor" stroke="none"/></svg></div>
+        <h3>대작이 대신 작업해드리니<br><em>영상을 만들 줄 몰라도</em><br>괜찮아요!</h3>
+      </article>
+      <article class="cn-card" aria-roledescription="카드" aria-label="2 / 4">
+        <div class="cn-top"><span class="cn-badge">대작의 장점 둘!</span><span>/ 04</span></div>
+        <div class="cn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6.5" rx="7" ry="3"/><path d="M5 6.5v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/><path d="M5 11.5v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/></svg></div>
+        <h3>대작이 제시하는 금액은<br><em>정말 싼 가격이에요.</em></h3>
+        <p class="cn-price">크몽 기념·행사 영상 제작 외주<br>중간 가격의 <b>약 20% 수준</b>이에요.</p>
+      </article>
+      <article class="cn-card" aria-roledescription="카드" aria-label="3 / 4">
+        <div class="cn-top"><span class="cn-badge">대작의 장점 셋!</span><span>/ 04</span></div>
+        <div class="cn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/><path d="M3.5 5.5 5.5 3.5M20.5 5.5 18.5 3.5"/></svg></div>
+        <h3>대작은 인공지능으로 제공되는 서비스이기에, <em>응대도 24시간 가능</em>하고, <em>작업속도도 굉장히 빨라요!</em></h3>
+      </article>
+      <article class="cn-card solve" aria-roledescription="카드" aria-label="4 / 4">
+        <div class="cn-top"><span class="cn-badge">대작의 장점 넷!</span><span>/ 04</span></div>
+        <div class="cn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5.5H5.5A2.5 2.5 0 0 0 8 9.5M16 5.5h2.5A2.5 2.5 0 0 1 16 9.5"/><path d="M12 12v3.5M9 19.5h6M10 15.5h4v4h-4z"/></svg></div>
+        <h3>이 모든 것들이 바로<br>당신을 <strong><em>영상제작 고수</em>로 만들어드릴 수 있는 이유입니다!</strong></h3>
+        <a class="cn-cta" href="#apply">바로 문의하기 <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+    <button type="button" class="cn-nav cn-next" aria-label="다음 카드" aria-controls="merit-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="cn-ctrl">
+    <button type="button" class="cn-mbtn cn-prev" aria-label="이전 카드" aria-controls="merit-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="cn-dots" role="tablist" aria-label="장점 카드 선택">
+      <button type="button" role="tab" aria-label="1번째 장점 카드" aria-current="true"></button>
+      <button type="button" role="tab" aria-label="2번째 장점 카드"></button>
+      <button type="button" role="tab" aria-label="3번째 장점 카드"></button>
+      <button type="button" role="tab" aria-label="4번째 장점 카드"></button>
+    </div>
+    <p class="cn-count" aria-live="polite"><b>1</b> / 4</p>
+    <button type="button" class="cn-mbtn cn-next" aria-label="다음 카드" aria-controls="merit-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
   </div>
 </div></section>
 
@@ -525,10 +586,10 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
 })();
 </script>
 <script>
-(function(){
-  var track = document.getElementById('cn-track');
+function initCardNews(trackId, secSelector){
+  var track = document.getElementById(trackId);
   if (!track) return;
-  var sec = track.closest('.pain');
+  var sec = track.closest(secSelector);
   var cards = Array.prototype.slice.call(track.querySelectorAll('.cn-card'));
   var dots = Array.prototype.slice.call(sec.querySelectorAll('.cn-dots button'));
   var prevs = Array.prototype.slice.call(sec.querySelectorAll('.cn-prev'));
@@ -574,7 +635,9 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
   track.addEventListener('scroll', function(){ clearTimeout(t); t = setTimeout(sync, 60); sync(); }, { passive: true });
   window.addEventListener('resize', sync);
   sync();
-})();
+}
+initCardNews('cn-track', '.pain');
+initCardNews('merit-track', '.merit');
 </script>
 </body>
 </html>
