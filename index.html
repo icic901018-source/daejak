@@ -312,6 +312,7 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="reviews-board.css">
 </head>
 <body>
 <header class="site-header" id="top"><div class="wrap header-inner">
@@ -321,6 +322,7 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
     <a href="#price">가격</a>
     <a href="#process">진행 순서</a>
     <a href="#guide">안내</a>
+    <a href="#review-board">이용 후기</a>
     <a class="nav-cta" href="#apply">의뢰하기</a>
   </nav>
 </div></header>
@@ -495,9 +497,17 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
   </div>
 </div></section>
 
-<section class="sec reviews" id="reviews" hidden aria-labelledby="reviews-title"><div class="wrap sec-grid">
-  <div class="sec-label"><span class="no">05 — REVIEWS</span><h2 id="reviews-title">이용 후기</h2><p>영상을 받아 보신 분의 이야기예요.</p></div>
-  <div class="review-list" id="review-list"></div>
+<section class="rb" id="review-board" hidden aria-labelledby="rb-title" data-reviews-src="reviews.json"><div class="wrap">
+  <div class="rb-head">
+    <div class="rb-title"><span class="rb-kicker">REVIEWS</span><h2 id="rb-title">이용 후기</h2></div>
+    <p class="rb-count">전체<b>0</b>건</p>
+  </div>
+  <div class="rb-board">
+    <div class="rb-cols" aria-hidden="true"><span>No</span><span>제목</span><span>글쓴이</span><span>작성시간</span></div>
+    <ul class="rb-list"></ul>
+  </div>
+  <nav class="rb-pager" aria-label="후기 페이지"></nav>
+  <p class="rb-note">이름은 가운데 글자를 가려 소개해요. 후기를 내려 달라고 말씀하시면 바로 내려 드려요.</p>
 </div></section>
 
 <section class="cta" id="apply" aria-labelledby="cta-title"><div class="wrap cta-grid">
@@ -545,46 +555,6 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
   <div class="foot-bottom"><span>© 대작</span></div>
 </div></footer>
 
-<script src="reviews.js"></script>
-<script>
-(function(){
-  function maskName(name){
-    var s = String(name || '').replace(/\s+/g, '').trim();
-    if (!s) return '';
-    if (s.length === 1) return 'O';
-    if (s.length === 2) return s.charAt(0) + 'O';
-    var mid = '';
-    for (var i = 0; i < s.length - 2; i++) mid += 'O';
-    return s.charAt(0) + mid + s.charAt(s.length - 1);
-  }
-  function esc(s){
-    return String(s == null ? '' : s)
-      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-  }
-  function showReviews(items){
-    if (!items || !items.length) return;
-    var list = document.getElementById('review-list');
-    var section = document.getElementById('reviews');
-    if (!list || !section) return;
-    var html = '';
-    for (var i = 0; i < items.length; i++){
-      var r = items[i] || {};
-      var name = maskName(r.name);
-      var type = String(r.type || '').trim();
-      var text = String(r.text || '').trim();
-      if (!name || !text) continue;
-      html += '<article class="review-card"><blockquote>' + esc(text) + '</blockquote>' +
-        '<p class="review-meta"><span class="who">' + esc(name) + '</span>' +
-        (type ? '<span class="kind">· ' + esc(type) + '</span>' : '') +
-        '</p></article>';
-    }
-    if (!html) return;
-    list.innerHTML = html;
-    section.hidden = false;
-  }
-  showReviews(Array.isArray(window.DAEJAK_REVIEWS) ? window.DAEJAK_REVIEWS : []);
-})();
-</script>
 <script>
 function initCardNews(trackId, secSelector){
   var track = document.getElementById(trackId);
@@ -639,5 +609,6 @@ function initCardNews(trackId, secSelector){
 initCardNews('cn-track', '.pain');
 initCardNews('merit-track', '.merit');
 </script>
+<script src="reviews-board.js"></script>
 </body>
 </html>
