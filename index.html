@@ -364,6 +364,44 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
   .doc{padding:48px 0 72px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Sample video previews */
+.type.has-samples{flex-wrap:wrap;align-content:flex-start}
+.type.has-samples>div{flex:1;min-width:0}
+.sample-open{align-self:flex-end;width:100%;margin-top:auto;padding:0;display:block;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--cream-2);color:var(--ink);font:inherit;cursor:pointer;text-align:center}
+.type.has-samples>div{margin-bottom:2px}
+.sample-open img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.sample-open-label{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 12px;font-size:.94rem;font-weight:700;color:var(--brown-deep)}
+.sample-open-label>span:first-child{font-size:.7rem;color:var(--coral-dark)}
+.sample-open:hover .sample-open-label{background:var(--brown-deep);color:#fff}
+.sample-open:hover .sample-open-label>span:first-child{color:#fff}
+.sample-modal{width:min(960px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:24px;border:1px solid var(--line);border-radius:22px;background:var(--cream);color:var(--ink);font-family:var(--sans);box-shadow:0 28px 80px rgba(43,35,32,.35);overflow:auto;overscroll-behavior:contain}
+.sample-modal::backdrop{background:rgba(30,22,18,.72)}
+.sample-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sample-head h3{font-family:var(--serif);font-size:1.45rem;line-height:1.4;letter-spacing:-.035em}
+.sample-close{flex:none;width:44px;height:44px;border:1px solid var(--line-2);border-radius:50%;background:#fff;color:var(--ink);font:inherit;font-size:1.7rem;line-height:1;cursor:pointer}
+.sample-notice{margin:12px 0 16px;padding:11px 14px;border:1px solid var(--line-2);border-radius:10px;background:var(--cream-2);color:var(--brown-deep);font-size:1rem;font-weight:700;line-height:1.6}
+.sample-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:14px}
+.sample-tabs[hidden]{display:none}
+.sample-tab{display:flex;align-items:center;gap:10px;min-width:0;min-height:44px;padding:7px 10px;border:1px solid var(--line-2);border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:.92rem;font-weight:600;line-height:1.35;text-align:left;cursor:pointer}
+.sample-tab img{display:block;flex:none;width:64px;height:36px;object-fit:cover;border-radius:5px}
+.sample-tab[aria-selected="true"]{border-color:var(--brown-deep);background:var(--brown-deep);color:#fff}
+.sample-player{width:min(100%,calc((100dvh - 300px) * 1.7778));min-height:0;margin:0 auto;aspect-ratio:16/9;background:#171310;border-radius:12px;overflow:hidden}
+.sample-player iframe{display:block;width:100%;height:100%;border:0}
+.sample-open:focus-visible,.sample-tab:focus-visible,.sample-close:focus-visible{outline:3px solid var(--coral-dark);outline-offset:3px}
+@media(max-width:759px){
+ .type.has-samples{padding:18px}
+ .sample-modal{width:calc(100% - 16px);max-height:calc(100dvh - 16px);padding:16px 12px;border-radius:16px}
+ .sample-head h3{font-size:1.15rem}
+ .sample-notice{margin:10px 0 12px;padding:10px 12px;font-size:.94rem}
+ .sample-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+ .sample-tab{flex:1 1 40%;justify-content:center;padding:9px 8px;text-align:center;font-size:.86rem}
+ .sample-tab img{display:none}
+ .sample-player{width:100%;border-radius:8px}
+}
+@media(max-width:759px) and (min-height:1px) and (max-height:500px){
+ .sample-player{width:min(100%,calc((100dvh - 100px) * 1.7778))}
+}
 </style>
 <link rel="stylesheet" href="reviews-board.css">
 </head>
@@ -499,6 +537,8 @@ footer{background:#4A2E24;color:#D8C3B7;padding:64px 0 40px;font-size:.88rem}
     <li class="type"><span class="ico" aria-hidden="true">⛪</span><div><h3>교회 소개 영상</h3><p>우리 교회를 따뜻하게 소개하는 영상이에요.</p></div></li>
     <li class="type"><span class="ico" aria-hidden="true">📚</span><div><h3>교회 교육부서 소개 영상</h3><p>교육부서의 이야기를 영상으로 소개해요.</p></div></li>
     <li class="type"><span class="ico" aria-hidden="true">🏪</span><div><h3>가게 홍보 영상</h3><p>카페·식당·옷가게 등 가게를 소개하는 영상을 만들어요.</p></div></li>
+    <li class="type"><span class="ico" aria-hidden="true">🎂</span><div><h3>생일·결혼기념 축하</h3><p>생일과 결혼기념일의 소중한 순간을 영상으로 담아 축하해요.</p></div></li>
+    <li class="type"><span class="ico" aria-hidden="true">🎓</span><div><h3>졸업·입학</h3><p>졸업하는 날과 설레는 입학의 순간을 한 편의 영상으로 남겨요.</p></div></li>
     <li class="type wide"><span class="ico" aria-hidden="true">🎙️</span><div><h3>강의 영상</h3><p>목소리만 녹음해서 보내 주시면, 자막과 화면을 입혀 강의 영상으로 만들어 드려요. 대본이나 슬라이드가 있으면 함께 보내 주셔도 돼요. 보내 주신 녹음이 신청하신 길이보다 길면, 맞는 길이로 바꾸고 차액은 잔금에 더해져요. 10분이 넘는 강의는 넘는 1분마다 5,000원이에요 (예: 20분 13만 원, 30분 18만 원). 60분이 넘는 강의는 카카오톡으로 문의해 주세요.</p></div></li>
   </ul>
 </div></section>
@@ -680,6 +720,7 @@ function initCardNews(trackId, secSelector){
 initCardNews('cn-track', '.pain');
 initCardNews('merit-track', '.merit');
 </script>
+<script src="video-samples.js"></script>
 <script src="reviews-board.js"></script>
 </body>
 </html>
