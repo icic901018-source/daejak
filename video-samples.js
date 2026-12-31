@@ -2,8 +2,7 @@
   'use strict';
   // Public base versions only. Add another entry to attach samples to an existing card.
   // For a new category, also set create, icon and description.
-  // Later categories: 교회 소개 영상, 교회 교육부서 소개 영상,
-  // 예배 안내 인트로, 행사 오프닝·카운트다운, 선교·봉사 보고.
+  // 교회 소개, 교회 교육부서 소개, 예배 안내 인트로, 행사 오프닝·카운트다운, 선교·봉사 보고 샘플 추가 (2027-01-01).
   const videoSamples = [
   {
     "id": "event",
@@ -26,6 +25,36 @@
         "label": "3분 · 신남에서 감동으로",
         "driveId": "1Lt30TF-6TLfeQYyAIPmO0XbmjUDzqfM9",
         "thumbnail": "assets/samples/e3.webp"
+      }
+    ]
+  },
+  {
+    "id": "church",
+    "title": "교회 소개 영상",
+    "videos": [
+      {
+        "code": "A1",
+        "label": "1분 · 따뜻한 포토북",
+        "driveId": "16gezUDrdJbXEHy7x2sDqS6ITXGw_IuKk",
+        "thumbnail": "assets/samples/a1.webp"
+      }
+    ]
+  },
+  {
+    "id": "edu",
+    "title": "교회 교육부서 소개 영상",
+    "videos": [
+      {
+        "code": "A2",
+        "label": "교육부서 소개 · 3분 · 모던 미니멀",
+        "driveId": "1nHherE-5OuUHD-EQMCC7B3YTnc575fQ1",
+        "thumbnail": "assets/samples/a2.webp"
+      },
+      {
+        "code": "A3",
+        "label": "청소년부 소개 · 1분 · MZ 감각",
+        "driveId": "17J7d5So6s5sqHXW_6OHKfdj8lWbIJlxc",
+        "thumbnail": "assets/samples/a3.webp"
       }
     ]
   },
@@ -86,6 +115,69 @@
         "label": "졸업 · 3분",
         "driveId": "1Doq7T45G5BcQgEid1aEx5Ft3drOUhCdn",
         "thumbnail": "assets/samples/g1.webp"
+      }
+    ]
+  },
+  {
+    "id": "worship-intro",
+    "title": "예배 안내 인트로",
+    "create": true,
+    "icon": "🙏",
+    "description": "예배가 시작되기 전, 예배 안내를 영상으로 전해 드려요.",
+    "videos": [
+      {
+        "code": "WB1",
+        "label": "1분 · 경건한 시네마틱",
+        "driveId": "1xhUn-xmCLnm3e_lWEox5LFJIjuR45nKY",
+        "thumbnail": "assets/samples/wb1.webp"
+      },
+      {
+        "code": "WB2",
+        "label": "1분 · 모던 워십",
+        "driveId": "1lXQJCX_CNN7Z1REfc-MiP42QbsDuR3ou",
+        "thumbnail": "assets/samples/wb2.webp"
+      }
+    ]
+  },
+  {
+    "id": "event-opening",
+    "title": "행사 오프닝·카운트다운",
+    "create": true,
+    "icon": "🎬",
+    "description": "수련회와 행사의 시작을 여는 오프닝 영상이에요.",
+    "videos": [
+      {
+        "code": "C1",
+        "label": "카운트다운 · 1분 · 에너지",
+        "driveId": "1ubl8SNOnne--GUOYAJ3MswEPtY8tdnR2",
+        "thumbnail": "assets/samples/c1.webp"
+      },
+      {
+        "code": "C2",
+        "label": "1분 · 시네마틱 트레일러",
+        "driveId": "1pfyeihtKeBOXNIsJbCHu5fZPR4899SUC",
+        "thumbnail": "assets/samples/c2.webp"
+      }
+    ]
+  },
+  {
+    "id": "mission",
+    "title": "선교·봉사 보고",
+    "create": true,
+    "icon": "🤝",
+    "description": "선교와 봉사활동의 이야기를 영상으로 보고해요.",
+    "videos": [
+      {
+        "code": "D1",
+        "label": "선교 보고 · 3분 · 다큐",
+        "driveId": "1r7wmhaMpY7E4xIxBHaVUUdHgjQoYHsfj",
+        "thumbnail": "assets/samples/d1.webp"
+      },
+      {
+        "code": "D2",
+        "label": "봉사활동 보고 · 1분 · 밝은 분위기",
+        "driveId": "1k16wyL8wTQ3NqjAExDcJhs8vY_Be4CSX",
+        "thumbnail": "assets/samples/d2.webp"
       }
     ]
   }
