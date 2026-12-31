@@ -101,7 +101,7 @@
   dialog.innerHTML =
     '<div class="sample-head"><h3 id="sample-modal-title"></h3>' +
     '<button type="button" class="sample-close" aria-label="샘플 영상 닫기">×</button></div>' +
-    '<p class="sample-notice" id="sample-modal-notice">예시 영상(AI 이미지 사용) · 실제 손님 작업이 아닌 예시예요<span class="sample-notice-sub">이 영상은 따로 요청 없이 기본 설정으로만 만든 예시예요. 대작 카톡으로 원하는 분위기, 음악, 문구, 꼭 넣고 싶은 장면을 자세히 알려 주실수록 우리 교회에 꼭 맞는 더 좋은 영상이 나와요.</span></p>' +
+    '<p class="sample-notice" id="sample-modal-notice">예시 영상(AI 이미지 사용) · 실제 손님 작업이 아닌 예시예요<span class="sample-notice-sub">이 샘플은 따로 요청 없이 기본 설정으로만 만든 영상이에요. 실제 제작에서는 대작 카톡으로 원하시는 분위기, 음악, 문구, 꼭 넣고 싶은 장면을 알려 주시면 하나하나 반영해서 훨씬 더 우리 교회다운 영상으로 만들어 드려요.</span></p>' +
     '<div class="sample-tabs" role="tablist" aria-label="샘플 영상 선택"></div>' +
     '<div class="sample-player" id="sample-player" role="tabpanel"></div>';
   document.body.appendChild(dialog);
