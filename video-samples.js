@@ -119,48 +119,6 @@
     ]
   },
   {
-    "id": "worship-intro",
-    "title": "예배 안내 인트로",
-    "create": true,
-    "icon": "🙏",
-    "description": "예배가 시작되기 전, 예배 안내를 영상으로 전해 드려요.",
-    "videos": [
-      {
-        "code": "WB1",
-        "label": "1분 · 경건한 시네마틱",
-        "driveId": "1xhUn-xmCLnm3e_lWEox5LFJIjuR45nKY",
-        "thumbnail": "assets/samples/wb1.webp"
-      },
-      {
-        "code": "WB2",
-        "label": "1분 · 모던 워십",
-        "driveId": "1lXQJCX_CNN7Z1REfc-MiP42QbsDuR3ou",
-        "thumbnail": "assets/samples/wb2.webp"
-      }
-    ]
-  },
-  {
-    "id": "event-opening",
-    "title": "행사 오프닝·카운트다운",
-    "create": true,
-    "icon": "🎬",
-    "description": "수련회와 행사의 시작을 여는 오프닝 영상이에요.",
-    "videos": [
-      {
-        "code": "C1",
-        "label": "카운트다운 · 1분 · 에너지",
-        "driveId": "1ubl8SNOnne--GUOYAJ3MswEPtY8tdnR2",
-        "thumbnail": "assets/samples/c1.webp"
-      },
-      {
-        "code": "C2",
-        "label": "1분 · 시네마틱 트레일러",
-        "driveId": "1pfyeihtKeBOXNIsJbCHu5fZPR4899SUC",
-        "thumbnail": "assets/samples/c2.webp"
-      }
-    ]
-  },
-  {
     "id": "mission",
     "title": "선교·봉사 보고",
     "create": true,
